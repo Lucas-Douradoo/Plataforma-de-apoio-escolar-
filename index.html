@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plataforma de Apoio Escolar — Comunitária</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <div>
+      <h1 class="brand">Plataforma de Apoio Escolar</h1>
+      <p class="tag">Reforço gratuito • Tutoria colaborativa • Gamificação</p>
+    </div>
+
+    <!-- Botão de menu hamburguer -->
+    <button class="menu-toggle" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Menu lateral (drawer) -->
+<nav class="side-menu" id="sideMenu">
+  <ul>
+    <li><a href="index.html">Início</a></li>
+    <li><a href="materials.html">Materiais</a></li>
+    <li><a href="quiz.html">Quiz</a></li>
+    <li><a href="questions.html">Perguntas</a></li>
+    <li><a href="performance.html">Desempenho</a></li>
+    <li><a href="login.html" class="nav-cta">Entrar / Cadastrar</a></li>
+  </ul>
+</nav>
+<div class="overlay" id="overlay"></div>
+  
+  
+  <main class="container main">
+    <section class="hero card">
+      <h2>Aprenda. Pratique. Evolua.</h2>
+      <p>Projetada para estudantes da rede pública: materiais organizados, quizzes gamificados e uma comunidade para tirar dúvidas.</p>
+      <div class="hero-actions">
+        <a class="btn big" href="materials.html">Explorar materiais</a>
+        <a class="btn big outline" href="quiz.html">Fazer quiz e ganhar pontos</a>
+      </div>
+    </section>
+
+    <section class="features">
+      <h3>O que você encontra aqui</h3>
+      <div class="grid-3">
+        <div class="card feature">
+          <h4>Materiais por assunto</h4>
+          <p>Pdfs, vídeos e tutoriais de estudo passo-a-passo por disciplina.</p>
+        </div>
+
+        <div class="card feature">
+          <h4>Quiz gamificado</h4>
+          <p>Responda, acerte e suba no ranking com pontos que acumulam no seu perfil.</p>
+        </div>
+
+        <div class="card feature">
+          <h4>Perguntas e comentários</h4>
+          <p>Qualquer pessoa pode postar uma pergunta destacada; cada pergunta tem comentários próprios.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-materials">
+      <h3>Materiais recomendados</h3>
+      <div id="featured-list" class="grid-3">
+        <!-- preenchido por script.js lendo data/materials.json -->
+      </div>
+    </section>
+
+    <section class="study-guides card">
+      <h3>Como estudar melhor — tutoriais rápidos</h3>
+      <ol>
+        <li><strong>Organize um plano semanal:<br></strong> 30–45 min por assunto, 3x por semana — priorize o que você erra.</li>
+        <li><strong>Estudo ativo:<br></strong> resolva exercícios antes de reler a teoria.</li>
+        <li><strong>Use técnica Pomodoro:<br></strong> 25 min focado / 5 min descanso.</li>
+        <li><strong>Explique para alguém:<br></strong> ensinar é a melhor forma de entender.</li>
+        <li><strong>Revise com quizzes:<br></strong> use nossa seção de quiz para treinar e ganhar pontos.</li>
+      </ol>
+    </section>
+
+    <section class="callout card">
+      <h3>Quer ajudar como tutor?</h3>
+      <p>Se você é professor, universitário ou estudante avançado e quer ajudar, entre em contato pelo formulário no rodapé (ou crie uma conta e deixe no perfil que você aceita tutorias).</p>
+      <a class="btn" href="register.html">Criar conta</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Plataforma Comunitária • Conteúdo aberto e gratuito</p>
+      <p class="small">Observação: este site está em desenvolvimento. Dados de pontuação e perguntas são salvos apenas no seu navegador.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

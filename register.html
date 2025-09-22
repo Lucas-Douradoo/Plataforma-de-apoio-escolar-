@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Cadastro</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <div class="container">
+    <a class="back-btn" href="index.html">⬅ Voltar</a>
+    <h2>Cadastro</h2>
+    <form onsubmit="registerUser(event)" class="card" style="max-width:480px;">
+      <input id="regName" type="text" placeholder="Nome" required>
+      <input id="regEmail" type="email" placeholder="Email" required>
+      <input id="regPassword" type="password" placeholder="Senha" required>
+      <button class="btn" type="submit">Criar conta</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

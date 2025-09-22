@@ -1,0 +1,34 @@
+[
+  {
+    "id": "mat-1",
+    "title": "Matemática: Operações e Problemas",
+    "description": "Gramática de operações, problemas com frações e porcentagens.",
+    "pdf": "assets/matematica.pdf",
+    "youtube": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "study_tips": "Resolva 10 exercícios por dia, anote erros e revise a teoria relacionada."
+  },
+  {
+    "id": "por-1",
+    "title": "Português: Interpretação de Texto",
+    "description": "Prática de leitura crítica e entendimento do sentido do texto.",
+    "pdf": "assets/portugues.pdf",
+    "youtube": "https://www.youtube.com/watch?v=3JZ_D3ELwOQ",
+    "study_tips": "Leia um parágrafo e resuma com suas próprias palavras antes de responder."
+  },
+  {
+    "id": "cien-1",
+    "title": "Ciências: Fotossíntese (vídeo + resumo)",
+    "description": "Conceitos básicos da fotossíntese e exemplos práticos.",
+    "pdf": "",
+    "youtube": "https://www.youtube.com/watch?v=Rk0rUgYkb64",
+    "study_tips": "Faça desenhos do processo e explique cada etapa em voz alta."
+  },
+  {
+    "id": "hist-1",
+    "title": "História: Independência do Brasil",
+    "description": "Linha do tempo e principais acontecimentos.",
+    "pdf": "assets/historia.pdf",
+    "youtube": "https://www.youtube.com/watch?v=2Vv-BfVoq4g",
+    "study_tips": "Monte uma linha do tempo com datas e personagens."
+  }
+]

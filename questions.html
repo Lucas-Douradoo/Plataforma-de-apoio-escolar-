@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Perguntas públicas — Plataforma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+ <header class="site-header">
+  <div class="container header-inner">
+    <div>
+      <h1 class="brand">Plataforma de Apoio Escolar</h1>
+      <p class="tag">Reforço gratuito • Tutoria colaborativa • Gamificação</p>
+    </div>
+
+    <!-- Botão de menu hamburguer -->
+    <button class="menu-toggle" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Menu lateral (drawer) -->
+<nav class="side-menu" id="sideMenu">
+  <ul>
+    <li><a href="index.html">Início</a></li>
+    <li><a href="materials.html">Materiais</a></li>
+    <li><a href="quiz.html">Quiz</a></li>
+    <li><a href="questions.html">Perguntas</a></li>
+    <li><a href="performance.html">Desempenho</a></li>
+    <li><a href="login.html" class="nav-cta">Entrar / Cadastrar</a></li>
+  </ul>
+</nav>
+<div class="overlay" id="overlay"></div>
+  
+<body>
+  <div class="container">
+    <a class="back-btn" href="index.html">⬅ Voltar</a>
+    <h2>Perguntas da comunidade</h2>
+
+    <section class="card">
+      <h3>Postar uma pergunta</h3>
+      <form id="askForm" onsubmit="postQuestion(event)">
+        <input id="qtitle" type="text" placeholder="Sobre qual assunto quer perguntar" required>
+        <textarea id="qbody" rows="4" placeholder="Explique sua dúvida..." required></textarea>
+        <button class="btn" type="submit">Publicar pergunta</button>
+      </form>
+    </section>
+
+    <section id="questionsList" style="margin-top:1rem;">
+      <!-- lista de perguntas preenchida por script.js -->
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

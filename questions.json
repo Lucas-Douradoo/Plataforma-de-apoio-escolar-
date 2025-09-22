@@ -1,0 +1,12 @@
+[
+  {
+    "id": "q-1",
+    "title": "Como resolver problemas com frações?",
+    "body": "Tenho dificuldade em somar frações de denominadores diferentes. Alguém pode explicar com exemplos?",
+    "author": "Visitante",
+    "created_at": "2025-09-20T00:00:00Z",
+    "comments": [
+      {"author":"TutorAna","text":"Comece encontrando o MMC dos denominadores e depois some os numeradores.","created_at":"2025-09-20T02:00:00Z"}
+    ]
+  }
+]
