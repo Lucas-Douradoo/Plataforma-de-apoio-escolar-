@@ -1,7 +1,7 @@
 // gera_quizzes.js
 const fs = require("fs");
 
-const subjects = ["Matemática", "Português", "Ciências", "História", "Geografia"];
+const subjects = ["Matemática", "Português", "Direito Constitucional", "Direito Adninistrativo", "Informática"];
 const quizzes = [];
 
 let globalId = 1;
